@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cryptomarkets"
+dynamic = ["version"]
+description = "Python client and CLI for the CryptoMarkets API: crypto exchange listings, delistings, warnings and notices. No key needed."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "CryptoMarkets", email = "contact@cryptomarkets.cc" }]
+keywords = ["crypto", "exchange", "listings", "delisting", "binance", "upbit", "api-client", "cryptomarkets"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://cryptomarkets.cc/developers"
+Documentation = "https://cryptomarkets.cc/developers"
+Source = "https://github.com/cryptomarkets-cc/cryptomarkets-py"
+Issues = "https://github.com/cryptomarkets-cc/cryptomarkets-py/issues"
+Changelog = "https://github.com/cryptomarkets-cc/cryptomarkets-py/blob/main/CHANGELOG.md"
+
+[project.scripts]
+cryptomarkets = "cryptomarkets.cli:main"
+
+[tool.hatch.version]
+path = "src/cryptomarkets/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cryptomarkets"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: calls the live API; runs only with CRYPTOMARKETS_LIVE=1"]
