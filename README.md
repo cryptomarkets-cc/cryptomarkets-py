@@ -10,7 +10,7 @@ you publish it, show the credit line (see [Terms](#terms)).
 ## Quickstart (30 seconds)
 
 ```bash
-pip install cryptomarkets
+pip install cryptomarkets-cc
 cryptomarkets listings --exchange binance --limit 3
 ```
 

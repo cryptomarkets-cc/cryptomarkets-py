@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
-name = "cryptomarkets"
+name = "cryptomarkets-cc"
 dynamic = ["version"]
 description = "Python client and CLI for the CryptoMarkets API: crypto exchange listings, delistings, warnings and notices. No key needed."
 readme = "README.md"

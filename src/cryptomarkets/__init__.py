@@ -4,7 +4,7 @@ Free to use, no key, on one condition: where you publish the data, show the visi
 "Data: CryptoMarkets" linking to https://cryptomarkets.cc. Docs: https://cryptomarkets.cc/developers
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .client import (  # noqa: E402 - __version__ first: the client's User-Agent reads it
     ApiError,
