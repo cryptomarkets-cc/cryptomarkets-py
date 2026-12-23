@@ -1,7 +1,7 @@
 # cryptomarkets (Python)
 
 A small typed Python client and command line for the [CryptoMarkets API](https://cryptomarkets.cc/developers): what
-crypto exchanges (Binance, Upbit, Coinbase, OKX, Bybit and 12 more) announce they list, delist or put under a warning,
+crypto exchanges (Binance, Upbit, Coinbase, OKX, Bybit and 18 more) announce they list, delist or put under a warning,
 their other notices, the listing history back to 2017, and which exchanges list a coin.
 
 Python 3.9+, no dependencies (standard library only), no key needed. Data: [CryptoMarkets](https://cryptomarkets.cc); where
