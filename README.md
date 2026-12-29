@@ -44,6 +44,9 @@ for item in cm.listings(exchange="binance", event="delisting", days=7).items:
     print("  ", item.url)    # the exchange's own announcement: link it second
 ```
 
+Small programs that run without the package: [examples](examples/): kimchi premium, trading fees, suspended withdrawals,
+where a coin trades, delistings of the coins you hold, new perpetuals.
+
 ## Command line
 
 ```bash
