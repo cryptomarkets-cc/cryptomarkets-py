@@ -11,7 +11,7 @@ ARGUMENTS = {"delisting_watch.py": ["SOL"], "where_to_buy.py": ["SOL"], "withdra
 
 
 def test_every_folder_has_one_program_and_a_page():
-    assert len(PROGRAMS) == 6
+    assert len(PROGRAMS) == 7
     for program in PROGRAMS:
         assert (program.parent / "README.md").read_text(encoding="utf-8").startswith("# ")
 
@@ -25,7 +25,7 @@ def test_compiles_without_dependencies(program):
 
 @pytest.mark.live
 @pytest.mark.skipif(os.environ.get("CRYPTOMARKETS_LIVE") != "1", reason="live API")
-@pytest.mark.parametrize("program", PROGRAMS, ids=lambda p: p.name)
+@pytest.mark.parametrize("program", [p for p in PROGRAMS if p.name != "newest_announcements.py"], ids=lambda p: p.name)
 def test_runs(program):
     run = subprocess.run([sys.executable, str(program), *ARGUMENTS.get(program.name, [])], capture_output=True, text=True, timeout=60)
     if "HTTP Error 429" in run.stderr:

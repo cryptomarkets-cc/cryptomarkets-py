@@ -10,5 +10,6 @@ Each folder holds one Python file without dependencies and a page with its real 
 | Which exchange has the lowest trading fee? | [trading-fees](trading-fees/) |
 | How high is the kimchi premium today? | [kimchi-premium](kimchi-premium/) |
 | Which perpetual futures are new? | [new-perpetuals](new-perpetuals/) |
+| Which exchanges have an announcements API of their own? | [exchange-announcement-apis](exchange-announcement-apis/) |
 
 New listings as they are announced: `cryptomarkets watch --event listing`, the command line of [this package](../README.md#command-line). All requests of the API: [cryptomarkets.cc/developers](https://cryptomarkets.cc/developers).
